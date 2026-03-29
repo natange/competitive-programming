@@ -1,0 +1,33 @@
+# ==================== Compiled binaries ====================
+*.exe
+*.out
+*.app
+*.bin
+
+# ==================== Object files ========================
+*.o
+*.obj
+*.slo
+*.lo
+
+# ==================== Precompiled headers =================
+*.gch
+*.pch
+
+# ==================== Sublime Text ========================
+*.sublime-workspace
+*.sublime-project
+
+# ==================== Build directories ===================
+build/
+Build/
+Debug/
+Release/
+bin/
+obj/
+out/
+
+# ==================== Other temporales ====================
+*.log
+*.tmp
+*.cache
